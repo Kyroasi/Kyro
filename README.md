@@ -1,4 +1,4 @@
-# Kyro
+# Kyroasi
 Olá! Eu sou Kyro 👋
 Desenvolvedor focado em bots para Discord, automações e aplicações web.
 
